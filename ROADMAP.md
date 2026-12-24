@@ -1,6 +1,6 @@
 # Roadmap
 
-**Onde estamos:** planejamento aprovado em 24/12/2026. F0 em andamento, só no computador do dono.
+**Onde estamos:** planejamento aprovado em 24/12/2026. F0 em andamento, repositórios públicos no GitHub desde 24/12/2026.
 
 ## F0
 - [x] Cinco repositórios Git locais
@@ -8,7 +8,7 @@
 - [x] Semana com 100 mil jogadores: média 6 ms, pior 14 ms (meta: 15 s). Piso: sem IA, mercado, finanças ou gravação
 - [x] Aplicativo vazio empacota no macOS e abre com a rede bloqueada
 - [ ] Instalar e abrir no Windows sem rede (não testado)
-- [ ] CI rodando (arquivos escritos, nunca executados: não há repositório remoto)
+- [x] CI verde no GitHub em match, career e desktop (o desktop compila e testa no Windows)
 
 ## Pendências do dono
 - [x] Nome: Dinastor ([NOME.md](NOME.md)); buscas e registro pendentes
