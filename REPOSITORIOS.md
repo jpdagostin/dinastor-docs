@@ -65,7 +65,7 @@ Houver um segundo consumidor real, ciclo de versão próprio ou licença diferen
 - **Dono:** começar na conta pessoal; criar uma organização quando entrar alguém ou antes de publicar. Nada de empresa de terceiros.
 - **Visibilidade:** todos públicos (decisão do dono em 24/12/2026). O código fica visível, mas a licença não autoriza uso nem cópia.
 - **Branch principal:** `main`.
-- **Proteção de branch:** disponível no plano gratuito para repositórios públicos; ainda não configurada.
+- **Proteção de branch:** `main` só recebe mudança por PR, sem exigir aprovação (há um único mantenedor), inclusive do dono; sem force push nem exclusão.
 - **Bibliotecas:** por serem públicas, a CI as baixa sem token.
 
 ## Estrutura inicial de diretórios
