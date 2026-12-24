@@ -1,0 +1,8 @@
+.env
+*.db
+go.work
+go.work.sum
+node_modules/
+dist/
+bin/
+.DS_Store
